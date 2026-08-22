@@ -108,13 +108,13 @@ const checkDraw=()=> {
      gameOver=true;
      turnInfo.innerText="";
 
- if(document.body.classList.contains("light-mode"))
+ if(document.body.classList.contains("light-m"))
     {
     status.style.color="#000000";
     } 
  else{
     status.style.color="beige";
- }
+    } 
  
 }};
 
