@@ -148,6 +148,12 @@ body{
         font-size: clamp(2rem,18vw,4rem);
         align-content: center;
     }
+    #status{
+        font-size:30px;
+    }
+    #new{
+        margin-top: 10px;
+    }
 }
 
 .light-mode{
