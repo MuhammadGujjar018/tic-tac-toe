@@ -167,7 +167,9 @@ body{
     .winning-pattern{
         background-color: #cbdadb;
     }
-  
+   #status{
+     color: black;
+  }
 }
 
 .toggle-btn{

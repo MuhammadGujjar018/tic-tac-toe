@@ -103,13 +103,19 @@ const checkDraw=()=> {
      let filled=[...cells].every((cell) => cell.innerText !== "");
      if(filled){
      status.innerText="It's A Draw!";
-     status.style.color="beige";
      info.classList.remove("hide");
      reset.classList.add("hide");
      gameOver=true;
      turnInfo.innerText="";
 
-    
+ if(document.body.classList.contains("light-mode"))
+    {
+    status.style.color="#000000";
+    } 
+ else{
+    status.style.color="beige";
+ }
+ 
 }};
 
 newGame.addEventListener("click", resetGame);
@@ -173,8 +179,8 @@ if(document.body.classList.contains("light-mode"))
 {
     status.style.color="#000000";
 }
-else{
+ else{
     status.style.color="beige";
-}
+ }
 });
 
